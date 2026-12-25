@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pembuat Prompt</title>
+<meta name="claude:search" content="Alat penyusun prompt AI berbahasa Indonesia. Isi ide, pilih jenis tugas, lalu salin prompt lengkap yang tersusun rapi. Prompt generator.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="menu">
+<h1>Pembuat Prompt</h1>
+<p>Menu utama</p>
+<button id="mulai">Mulai buat prompt</button>
+</main>
+<main id="app" hidden>
+<button id="balik">Kembali ke menu</button>
+<h1>Pembuat Prompt</h1>
+<p>Tulis idenya, dapatkan prompt yang jelas dan lengkap.</p>
+<label for="jenis">Jenis tugas</label>
+<select id="jenis"></select>
+<label for="ide">Apa yang ingin dibuat?</label>
+<textarea id="ide" rows="3" placeholder="Contoh: game balap becak 3D untuk Android"></textarea>
+<label for="untuk">Untuk siapa?</label>
+<input id="untuk" placeholder="Contoh: anak SMP, pemilik warung">
+<label for="detail">Fitur atau syarat penting (satu per baris)</label>
+<textarea id="detail" rows="4" placeholder="Bisa dimainkan tanpa internet&#10;Kontrol layar sentuh"></textarea>
+<label for="hasil">Bentuk hasil</label>
+<input id="hasil">
+<label for="gaya">Gaya bahasa</label>
+<select id="gaya"><option>Santai dan jelas</option><option>Formal</option><option>Teknis dan rinci</option><option>Persuasif</option></select>
+<button id="salin">Salin prompt</button>
+<label>Prompt Anda</label>
+<pre id="out"></pre>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
